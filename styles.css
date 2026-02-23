@@ -1,0 +1,162 @@
+body {
+  font-family: sans-serif;
+  background: #191919;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.todo-input button {
+  padding: 10px 15px;
+  background: orange;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  color: black;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #333;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li button {
+  background: red;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: orange;
+  color: black;
+}
+.theme-toggle-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+#themeToggle {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+}
+
+#themeToggle:hover {
+  background: #444;
+  transform: translateY(-2px);
+}
+
+/* LIGHT MODE */
+body.light {
+  background: #f5f5f5;
+  color: #222;
+}
+
+body.light .container {
+  background: #fff;
+  color: #222;
+}
+
+body.light .task-item {
+  background: #e0e0e0;
+  color: #222;
+}
+
+body.light .task-item span[style] {
+  opacity: 0.6; /* completed task dim */
+}
+
+body.light .todo-input input {
+  background: #fff;
+  color: #222;
+}
+
+body.light .todo-input button,
+body.light .filter-btn,
+body.light #themeToggle {
+  color: #222;
+}
+
+body.light .filter-btn.active {
+  background: orange;
+  color: black;
+}
+
+body.light .task-item .complete-btn {
+  background: green;
+}
+
+body.light .task-item .delete-btn {
+  background: red;
+}

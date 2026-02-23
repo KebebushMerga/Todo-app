@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="theme-toggle-container">
+        <button id="themeToggle">🌙</button>
+      </div>
+      <h1>To-Do App</h1>
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Enter a new task" />
+        <button id="addTaskBtn">Add</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <ul id="taskList">
+        <!-- Tasks will appear here -->
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
